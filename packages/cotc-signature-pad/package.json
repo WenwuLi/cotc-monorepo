@@ -1,0 +1,52 @@
+{
+    "name": "cotc-signature-pad",
+    "version": "1.0.4",
+    "description": "A JavaScript-based signature pad component that supports both touch and mouse operations, designed for collecting user signatures on web pages.",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "clean": "rimraf dist",
+        "test": "echo \"No tests yet\" && exit 0",
+        "lint": "eslint src --ext .ts"
+    },
+    "keywords": [
+        "signature",
+        "pad",
+        "canvas",
+        "javascript",
+        "typescript",
+        "component",
+        "cotc",
+        "cotc-signature-pad"
+    ],
+    "author": "menmou",
+    "license": "ISC",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/your-username/cotc-monorepo.git",
+        "directory": "packages/cotc-signature-pad"
+    },
+    "devDependencies": {
+        "rimraf": "^5.0.5",
+        "tsup": "^8.0.1",
+        "typescript": "^5.3.3"
+    },
+    "peerDependencies": {},
+    "publishConfig": {
+        "access": "public"
+    }
+}
