@@ -6,21 +6,35 @@
 
 ::: code-group
 
-```bash [npm]
+```bash [SignaturePad - npm]
 npm install cotc-signature-pad
 ```
 
-```bash [pnpm]
+```bash [SignaturePad - pnpm]
 pnpm add cotc-signature-pad
 ```
 
-```bash [yarn]
+```bash [SignaturePad - yarn]
 yarn add cotc-signature-pad
+```
+
+```bash [MonitorSDK - npm]
+npm install cotc-monitor-sdk
+```
+
+```bash [MonitorSDK - pnpm]
+pnpm add cotc-monitor-sdk
+```
+
+```bash [MonitorSDK - yarn]
+yarn add cotc-monitor-sdk
 ```
 
 :::
 
 ## 基本使用
+
+### SignaturePad
 
 ```html
 <canvas id="signature"></canvas>
@@ -35,9 +49,32 @@ const pad = new SignaturePad('signature', {
 });
 ```
 
+### MonitorSDK
+
+```typescript
+import monitor from 'cotc-monitor-sdk';
+
+// 初始化
+monitor.init({
+  appId: 'your-app-id',
+  endpoint: 'https://api.example.com/collect'
+});
+
+// 页面埋点
+monitor.trackPage();
+
+// 事件埋点
+monitor.trackEvent({
+  name: 'button_click',
+  buttonId: 'submit'
+});
+```
+
 ## TypeScript 支持
 
 所有组件都提供完整的 TypeScript 类型定义：
+
+### SignaturePad
 
 ```typescript
 import SignaturePad, { SignaturePadOptions } from 'cotc-signature-pad';
@@ -50,4 +87,20 @@ const options: SignaturePadOptions = {
 };
 
 const pad = new SignaturePad('signature', options);
+```
+
+### MonitorSDK
+
+```typescript
+import monitor, { MonitorInitOptions } from 'cotc-monitor-sdk';
+
+const options: MonitorInitOptions = {
+  appId: 'my-app',
+  endpoint: 'https://api.example.com/collect',
+  debug: true,
+  enableError: true,
+  enableBehavior: true
+};
+
+monitor.init(options);
 ```
