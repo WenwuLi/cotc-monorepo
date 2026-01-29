@@ -32,14 +32,15 @@ export default defineConfig({
                 {
                     text: '组件',
                     items: [
-                        { text: 'SignaturePad 签名板', link: '/components/signature-pad' }
+                        { text: 'SignaturePad 签名板', link: '/components/signature-pad' },
+                        { text: 'MonitorSDK 监控 SDK', link: '/components/monitor-sdk' }
                     ]
                 }
             ]
         },
 
         socialLinks: [
-            { icon: 'github', link: 'https://github.com/your-username/cotc-monorepo' }
+            { icon: 'github', link: 'https://github.com/WenwuLi/cotc-monorepo' }
         ],
 
         footer: {

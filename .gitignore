@@ -36,4 +36,5 @@ coverage
 .cache
 
 # VitePress
-.vitepress/cache
+**/.vitepress/cache
+**/.vitepress/dist
